@@ -1,0 +1,63 @@
+PATIENT MEDICAL RECORD
+
+Patient Name: Robert H. Calloway
+Date of Birth: 09/03/1948
+Gender: Male
+Insurance Member ID: MCR-2948710
+Attending Physician: Dr. Amara Osei
+Department: Geriatrics / Internal Medicine
+Admission Date: 06/22/2026
+Discharge Date: 06/25/2026
+
+CHIEF COMPLAINT:
+78-year-old male with dizziness, confusion, and two falls in the past week.
+Family concerned about increasing forgetfulness and medication compliance issues.
+
+CLINICAL SYMPTOMS:
+- Dizziness and orthostatic hypotension
+- Confusion / disorientation (new onset)
+- Two falls in past 7 days
+- Bilateral leg swelling (worsening)
+- Fatigue
+
+PAST MEDICAL HISTORY:
+- Atrial fibrillation (chronic)
+- Congestive heart failure (EF 35%)
+- Type 2 Diabetes Mellitus
+- Chronic pain (lumbar spinal stenosis)
+- Depression (major, recurrent)
+- Hypothyroidism
+- Hypertension
+
+DIAGNOSES:
+1. Polypharmacy adverse effects — ICD-10: T36.9XXA — Severe
+2. Congestive Heart Failure, acute exacerbation — ICD-10: I50.9 — Moderate
+3. Atrial Fibrillation — ICD-10: I48.91 — Moderate
+4. Major Depressive Disorder — ICD-10: F33.1 — Mild
+5. Type 2 Diabetes Mellitus — ICD-10: E11.9 — Mild
+
+MEDICATIONS PRESCRIBED:
+- Warfarin 5mg, oral, once daily, ongoing (for AFib)
+- Amiodarone 200mg, oral, once daily, ongoing (antiarrhythmic)
+- Oxycodone 10mg, oral, every 6 hours as needed, ongoing (pain)
+- Metformin 1000mg, oral, twice daily, ongoing (diabetes)
+- Furosemide 40mg, oral, once daily, ongoing (heart failure)
+- Sertraline 100mg, oral, once daily, ongoing (depression)
+- Levothyroxine 75mcg, oral, once daily, ongoing (hypothyroidism)
+- Lisinopril 5mg, oral, once daily, ongoing (heart failure / BP)
+
+LAB RESULTS:
+- INR: 4.1 (High — therapeutic range 2.0–3.0 for AFib)
+- BNP: 1,240 pg/mL (High — Normal < 100)
+- Blood Glucose: 212 mg/dL
+- Serum Sodium: 129 mEq/L (Low — Normal 135–145)
+- Creatinine: 1.9 mg/dL (Elevated)
+
+TREATMENT:
+- Warfarin dose held — INR supratherapeutic
+- Amiodarone and Oxycodone interaction flagged by pharmacy
+- Medication reconciliation consult ordered
+- Fall prevention protocol initiated
+- Cardiology consult placed
+
+DISCHARGE CONDITION: Stable — medication regimen under revision

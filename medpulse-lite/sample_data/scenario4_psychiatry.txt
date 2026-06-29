@@ -1,0 +1,56 @@
+PATIENT MEDICAL RECORD
+
+Patient Name: Maria Delgado-Reyes
+Date of Birth: 11/22/1991
+Gender: Female
+Insurance Member ID: BCBS-779043
+Attending Physician: Dr. Kevin Huang
+Department: Inpatient Psychiatry
+Admission Date: 06/18/2026
+Discharge Date: 06/23/2026
+
+CHIEF COMPLAINT:
+34-year-old female with treatment-resistant schizophrenia admitted for acute
+psychotic episode. Reports auditory hallucinations, paranoid ideation, and
+refusal to eat for 3 days. Brought in by family after neighbor called 911.
+
+CLINICAL SYMPTOMS:
+- Auditory hallucinations (command type)
+- Paranoid delusions (believes food is poisoned)
+- Agitation and aggression
+- Insomnia (72+ hours)
+- Disorganized speech
+- Refusal to take outpatient medications for 2 weeks
+
+DIAGNOSES:
+1. Schizophrenia, paranoid type — ICD-10: F20.0 — Severe
+2. Medication non-adherence — ICD-10: Z91.19 — Moderate
+3. Malnutrition, mild — ICD-10: E44.1 — Mild
+
+MEDICATIONS PRESCRIBED:
+- Clozapine 300mg, oral, twice daily (treatment-resistant schizophrenia)
+- Benztropine 1mg, oral, twice daily (EPS prophylaxis)
+- Lorazepam 1mg, oral, as needed up to 3x daily (acute agitation)
+- Haloperidol 5mg, IM, once (acute agitation on admission — single dose)
+- Multivitamin, oral, once daily
+
+MONITORING NOTES:
+- Clozapine requires weekly ANC monitoring (REMS program)
+- ANC on admission: 2,800 cells/µL (within acceptable range)
+- Baseline ECG: QTc 448ms — borderline, monitor closely
+- Weight: 112 lbs (BMI 18.1 — underweight)
+
+LAB RESULTS:
+- ANC: 2,800 cells/µL (acceptable for Clozapine continuation)
+- Fasting glucose: 96 mg/dL (normal)
+- Lipid panel: LDL 142 mg/dL (borderline high)
+- Prolactin: 88 ng/mL (elevated — consistent with antipsychotic use)
+
+TREATMENT:
+- Clozapine re-initiated under close monitoring
+- Nutritional support — high-calorie meals, dietitian consult
+- Individual therapy initiated
+- Family psychoeducation session completed
+- Outpatient psychiatry and REMS enrollment confirmed at discharge
+
+DISCHARGE CONDITION: Improved — outpatient follow-up in 1 week

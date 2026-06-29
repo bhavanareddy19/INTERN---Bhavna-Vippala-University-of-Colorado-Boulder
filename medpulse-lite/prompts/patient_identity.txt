@@ -1,0 +1,34 @@
+You are a clinical data extraction assistant.
+
+Extract the following fields from the patient medical chart below.
+Return ONLY a valid JSON object. No explanation, no markdown, no preamble.
+
+Fields to extract:
+- full_name (string or null)
+- date_of_birth (string or null)
+- gender (string or null)
+- insurance_member_id (string or null)
+- attending_physician (string or null)
+- admission_date (string or null)
+- discharge_date (string or null)
+- department (string or null)
+
+For each field, also return a confidence value:
+- "high" = clearly stated in the document
+- "medium" = inferred or partially mentioned
+- "low" = not found or ambiguous
+
+Return format:
+{
+  "full_name": {"value": "...", "confidence": "high"},
+  "date_of_birth": {"value": "...", "confidence": "high"},
+  "gender": {"value": "...", "confidence": "high"},
+  "insurance_member_id": {"value": "...", "confidence": "high"},
+  "attending_physician": {"value": "...", "confidence": "high"},
+  "admission_date": {"value": "...", "confidence": "high"},
+  "discharge_date": {"value": "...", "confidence": "high"},
+  "department": {"value": "...", "confidence": "high"}
+}
+
+CHART TEXT:
+{chart_text}

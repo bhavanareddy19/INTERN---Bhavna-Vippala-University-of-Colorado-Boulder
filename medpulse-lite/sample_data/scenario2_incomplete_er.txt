@@ -1,0 +1,40 @@
+EMERGENCY DEPARTMENT RECORD
+
+Patient: John (last name unknown)
+DOB: Unknown
+Gender: Male — approximate age 55-65
+Insurance: Not provided / uninsured
+Attending: Dr. S. Patel (on-call)
+Dept: Emergency Medicine
+Admission: 06/20/2026
+Discharge: Still admitted
+
+CHIEF COMPLAINT:
+Patient brought in by ambulance. Unresponsive at scene, altered mental status.
+Limited history available — no family present.
+
+SYMPTOMS REPORTED BY EMS:
+- Unconscious at scene
+- Labored breathing
+- Possible fall / head trauma
+
+DIAGNOSES:
+- Suspected opioid overdose (working diagnosis)
+- Possible closed head injury — imaging pending
+
+MEDICATIONS:
+- Naloxone administered en route by EMS (dose unclear from report)
+- Started on something for blood pressure — chart illegible
+
+LAB / VITALS:
+- BP: 88/52 (critically low)
+- O2 sat: 84% on room air
+- GCS: 7
+- Tox screen: pending
+
+TREATMENT:
+- Intubated in ED
+- IV access established
+- Family/next of kin: not located
+
+DISCHARGE CONDITION: Critical — ICU transfer pending

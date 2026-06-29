@@ -1,0 +1,44 @@
+PATIENT MEDICAL RECORD
+
+Patient Name: Jane Doe
+Date of Birth: 03/14/1978
+Gender: Female
+Insurance Member ID: BCB-447821
+Attending Physician: Dr. Michael Torres
+Department: Internal Medicine
+Admission Date: 06/15/2026
+Discharge Date: 06/18/2026
+
+CHIEF COMPLAINT:
+Patient presented with severe chest pain radiating to left arm, shortness of breath, and dizziness for approximately 2 hours prior to admission.
+
+CLINICAL SYMPTOMS:
+- Chest pain (8/10 severity)
+- Shortness of breath
+- Diaphoresis
+- Nausea
+
+DIAGNOSES:
+1. Acute ST-Elevation Myocardial Infarction (STEMI) — ICD-10: I21.3 — Severe
+2. Type 2 Diabetes Mellitus — ICD-10: E11.9 — Moderate
+3. Essential Hypertension — ICD-10: I10 — Moderate
+
+MEDICATIONS PRESCRIBED:
+- Aspirin 325mg, oral, once daily, 30 days
+- Metformin 500mg, oral, twice daily, 90 days
+- Lisinopril 10mg, oral, once daily, indefinite
+- Warfarin 5mg, oral, once daily, 6 months
+
+LAB RESULTS:
+- Troponin I: 2.4 ng/mL (High — Normal < 0.04)
+- Blood Glucose: 187 mg/dL (High — Normal 70-100)
+- HbA1c: 8.2% (High — Normal < 5.7%)
+- Blood Pressure: 158/94 mmHg
+
+TREATMENT:
+- Emergency PCI (percutaneous coronary intervention) performed
+- Drug-eluting stent placed in LAD artery
+- Cardiac rehabilitation referral made
+- Follow-up with cardiologist in 2 weeks
+
+DISCHARGE CONDITION: Stable
