@@ -13,7 +13,7 @@
 | 2 | Written Report (PDF) | [`deliverables/MedPulse_Report_Cotiviti.pdf`](deliverables/MedPulse_Report_Cotiviti.pdf) |
 | 3 | Slide Presentation | [`deliverables/Clinical-NLP-for-Healthcare-Payment-Integrity.pptx`](deliverables/Clinical-NLP-for-Healthcare-Payment-Integrity.pptx) |
 | 4 | POC Demo Code | [`medpulse-lite/`](medpulse-lite/) |
-| 5 | Video Recording | *(link to be added upon upload)* |
+| 5 | Video Recording | [Video Demo.mp4](https://github.com/bhavanareddy19/INTERN---Bhavna-Vippala-University-of-Colorado-Boulder/blob/main/deliverables/Video%20Demo.mp4) |
 
 ---
 
